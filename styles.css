@@ -23,6 +23,19 @@ body{
     justify-self: end;
 }
 
+#search{
+    background-color: rgb(206, 155, 255);
+    border: 1px solid rgb(138, 43, 226);
+    border-radius: 4px;
+}
+
+#searchBtn{
+    padding: 0 4px;
+    background-color: rgb(206, 155, 255);
+    border: 1px solid rgb(138, 43, 226);
+    border-radius: 4px;
+}
+
 #weatherCard{
     align-self: center;
     padding: 36px 54px;
